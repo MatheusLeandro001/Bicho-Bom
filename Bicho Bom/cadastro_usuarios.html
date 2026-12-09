@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro | Bicho Bom Pet Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container" style="max-width:420px;">
+        <div class="logo">🐾 Bicho <span>Bom</span><small>Pet Shop</small></div>
+        <h2>Cadastro de Usuário</h2>
+        <form action="cadastro_usuarios.php" method="POST">
+            <label>Nome:</label>
+            <input type="text" name="nome" required>
+            <label>E-mail:</label>
+            <input type="email" name="email" required>
+            <label>Senha:</label>
+            <input type="password" name="senha" required>
+            <button type="submit">Cadastrar</button>
+        </form>
+        <a class="voltar" href="login.html">Já possui cadastro? Fazer login</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,152 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    background: #dcdcdc;
+    display: flex;
+    justify-content: center;
+    padding: 30px 15px;
+}
+
+.container {
+    background: #587b96;
+    color: #fff;
+    width: 100%;
+    max-width: 750px;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.logo span {
+    color: #1b2836;
+}
+
+.logo small {
+    display: block;
+    font-size: 12px;
+    font-weight: normal;
+}
+
+h2,
+h3 {
+    margin: 15px 0 10px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: left;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+input,
+select {
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    width: 100%;
+}
+
+button,
+.botao {
+    background: #2b8be6;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+button:hover,
+.botao:hover {
+    background: #1d70c2;
+}
+
+.sair {
+    background: #d9534f;
+    width: 100%;
+    max-width: 400px;
+}
+
+.sair:hover {
+    background: #c9302c;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.menu a,
+.voltar {
+    color: #dbeeff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.menu a:hover,
+.voltar:hover {
+    text-decoration: underline;
+}
+
+.voltar {
+    display: block;
+    margin-top: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: #fff;
+    color: #333;
+    border-radius: 8px;
+    overflow: hidden;
+    font-size: 14px;
+}
+
+th,
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+th {
+    background: #3b5870;
+    color: #fff;
+}
+
+td a {
+    color: #2b8be6;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 5px;
+}
+
+img{
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 6px;
+}
